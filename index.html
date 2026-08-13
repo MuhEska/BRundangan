@@ -116,7 +116,6 @@
             transform: translateY(-2px);
         }
 
-        /* --- STYLE KETERANGAN / INFO BOX BARU --- */
         .info-card {
             background: rgba(255, 0, 0, 0.05);
             border: 1px solid rgba(255, 0, 0, 0.3);
@@ -138,35 +137,11 @@
             text-transform: uppercase;
         }
 
-        .info-card h3 i {
-            color: var(--primary-red);
-        }
-
-        .info-card ul {
-            list-style: none;
-            padding-left: 0;
-        }
-
-        .info-card ul li {
-            position: relative;
-            padding-left: 1.5rem;
-            margin-bottom: 0.6rem;
-            font-size: 0.88rem;
-            color: #e2e8f0;
-            line-height: 1.5;
-        }
-
-        .info-card ul li::before {
-            content: '➢';
-            position: absolute;
-            left: 0;
-            color: var(--primary-red);
-            font-weight: bold;
-        }
-
-        .info-card ul li strong {
-            color: #fff;
-        }
+        .info-card h3 i { color: var(--primary-red); }
+        .info-card ul { list-style: none; padding-left: 0; }
+        .info-card ul li { position: relative; padding-left: 1.5rem; margin-bottom: 0.6rem; font-size: 0.88rem; color: #e2e8f0; line-height: 1.5; }
+        .info-card ul li::before { content: '➢'; position: absolute; left: 0; color: var(--primary-red); font-weight: bold; }
+        .info-card ul li strong { color: #fff; }
 
         .info-card .highlight-text {
             background: rgba(139, 0, 0, 0.3);
@@ -181,18 +156,8 @@
             gap: 8px;
         }
 
-        /* ------------------------------------ */
-
-        .form-group {
-            margin-bottom: 1.8rem;
-            position: relative;
-        }
-
-        .form-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1rem;
-        }
+        .form-group { margin-bottom: 1.8rem; position: relative; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 
         label {
             display: flex;
@@ -207,16 +172,9 @@
             font-family: 'Oxanium', sans-serif;
         }
 
-        label i {
-            color: var(--primary-red);
-            font-size: 1.1rem;
-        }
+        label i { color: var(--primary-red); font-size: 1.1rem; }
 
-        input[type="text"], 
-        input[type="date"], 
-        input[type="time"], 
-        textarea, 
-        input[type="file"] {
+        input[type="text"], input[type="date"], input[type="time"], textarea, input[type="file"] {
             width: 100%;
             padding: 1.1rem;
             background: rgba(0, 0, 0, 0.5);
@@ -229,8 +187,7 @@
             transition: 0.3s;
         }
 
-        input[type="date"]::-webkit-calendar-picker-indicator,
-        input[type="time"]::-webkit-calendar-picker-indicator {
+        input[type="date"]::-webkit-calendar-picker-indicator, input[type="time"]::-webkit-calendar-picker-indicator {
             filter: invert(1) sepia(1) saturate(5) hue-rotate(-50deg);
             cursor: pointer;
         }
@@ -242,16 +199,8 @@
             box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
         }
 
-        textarea {
-            resize: vertical;
-            min-height: 120px;
-        }
-
-        input[type="file"] {
-            padding: 0.9rem;
-            border-style: dashed;
-            cursor: pointer;
-        }
+        textarea { resize: vertical; min-height: 120px; }
+        input[type="file"] { padding: 0.9rem; border-style: dashed; cursor: pointer; }
 
         input[type="file"]::-webkit-file-upload-button {
             background: var(--dark-red);
@@ -271,23 +220,8 @@
             box-shadow: var(--glow);
         }
 
-        .hint {
-            font-size: 0.8rem;
-            color: #ff9999;
-            margin-top: 0.8rem;
-            font-weight: 500;
-            display: flex;
-            align-items: start;
-            gap: 5px;
-        }
-
-        .file-count-info {
-            font-size: 0.9rem;
-            margin-top: 0.8rem;
-            color: var(--text-gray);
-            font-weight: 600;
-            font-family: 'Oxanium', sans-serif;
-        }
+        .hint { font-size: 0.8rem; color: #ff9999; margin-top: 0.8rem; font-weight: 500; display: flex; align-items: start; gap: 5px; }
+        .file-count-info { font-size: 0.9rem; margin-top: 0.8rem; color: var(--text-gray); font-weight: 600; font-family: 'Oxanium', sans-serif; }
 
         button#submitBtn {
             width: 100%;
@@ -308,84 +242,19 @@
             overflow: hidden;
         }
 
-        button#submitBtn:hover {
-            box-shadow: var(--glow);
-            transform: scale(1.01);
-        }
+        button#submitBtn:hover { box-shadow: var(--glow); transform: scale(1.01); }
+        button:disabled { background: #444 !important; border: 1px solid #555 !important; color: #888 !important; cursor: not-allowed; box-shadow: none !important; transform: none !important; }
 
-        button:disabled {
-            background: #444 !important;
-            border: 1px solid #555 !important;
-            color: #888 !important;
-            cursor: not-allowed;
-            box-shadow: none !important;
-            transform: none !important;
-        }
+        #successSection { display: none; text-align: center; padding: 2rem 0; animation: glitchIn 0.5s ease; }
+        .success-icon { font-size: 80px; color: #fff; margin-bottom: 20px; text-shadow: var(--glow); animation: pulse 2s infinite; }
+        .notice-box { background: rgba(139, 0, 0, 0.15); border: 1px solid var(--primary-red); padding: 20px; border-radius: 12px; font-size: 0.9rem; color: #ffcccc; margin: 30px 0; text-align: left; line-height: 1.7; }
+        .form-footer { margin-top: 2.5rem; text-align: center; border-top: 1px solid #333; padding-top: 1.5rem; }
+        .social-link { color: var(--text-gray); text-decoration: none; font-weight: 500; font-size: 0.9rem; transition: 0.3s; }
+        .social-link:hover { color: var(--primary-red); text-shadow: 0 0 5px var(--primary-red); }
 
-        #successSection {
-            display: none;
-            text-align: center;
-            padding: 2rem 0;
-            animation: glitchIn 0.5s ease;
-        }
-
-        .success-icon {
-            font-size: 80px;
-            color: #fff;
-            margin-bottom: 20px;
-            text-shadow: var(--glow);
-            animation: pulse 2s infinite;
-        }
-
-        .notice-box {
-            background: rgba(139, 0, 0, 0.15);
-            border: 1px solid var(--primary-red);
-            padding: 20px;
-            border-radius: 12px;
-            font-size: 0.9rem;
-            color: #ffcccc;
-            margin: 30px 0;
-            text-align: left;
-            line-height: 1.7;
-        }
-
-        .form-footer {
-            margin-top: 2.5rem;
-            text-align: center;
-            border-top: 1px solid #333;
-            padding-top: 1.5rem;
-        }
-
-        .social-link {
-            color: var(--text-gray);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: 0.3s;
-        }
-
-        .social-link:hover {
-            color: var(--primary-red);
-            text-shadow: 0 0 5px var(--primary-red);
-        }
-
-        @keyframes glitchIn {
-            0% { opacity: 0; transform: translateY(10px); }
-            100% { opacity: 1; transform: translateY(0); }
-        }
-
-        @keyframes pulse {
-            0% { transform: scale(1); opacity: 1; }
-            50% { transform: scale(1.05); opacity: 0.8; }
-            100% { transform: scale(1); opacity: 1; }
-        }
-
-        @media (max-width: 600px) {
-            body { padding: 1rem; }
-            .container { padding: 1.5rem; border-radius: 12px; }
-            .header h1 { font-size: 2rem; }
-            .form-row { grid-template-columns: 1fr; }
-        }
+        @keyframes glitchIn { 0% { opacity: 0; transform: translateY(10px); } 100% { opacity: 1; transform: translateY(0); } }
+        @keyframes pulse { 0% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.05); opacity: 0.8; } 100% { transform: scale(1); opacity: 1; } }
+        @media (max-width: 600px) { body { padding: 1rem; } .container { padding: 1.5rem; border-radius: 12px; } .header h1 { font-size: 2rem; } .form-row { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -400,7 +269,6 @@
             </a>
         </div>
 
-        <!-- KETERANGAN / KETENTUAN PENGAJUAN EVENT -->
         <div class="info-card">
             <h3><i class="fas fa-bullhorn"></i> PENTING & GRATIS 100%!</h3>
             <ul>
@@ -428,6 +296,11 @@
             <div class="form-group">
                 <label for="map"><i class="fas fa-vr-cardboard"></i> Nama Map / Game Roblox</label>
                 <input type="text" id="map" placeholder="Contoh: Proyek Brebes Selatan [BETA]" required>
+            </div>
+
+            <div class="form-group">
+                <label for="linkGame"><i class="fas fa-link"></i> Link Map / Game Roblox</label>
+                <input type="text" id="linkGame" placeholder="https://www.roblox.com/games/..." required>
             </div>
 
             <div class="form-group form-row">
@@ -487,6 +360,9 @@
 
 <script>
     const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1536186652610002974/h5IxlhCBg13Ymtl0hwbIKQNI8HsMpggeJ_TbC-DR1dsByGnE5yEA1Zz5RTfvcxsTwBsM";
+    
+    // URL Google Apps Script Web App Baru
+    const SPREADSHEET_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyzlk8WK_PARNcXllRFGX2tE2JJD1Q8MqJe4NaOOdq5kNRum_psQ_jmrFNtv_nlHPPp/exec";
 
     const form = document.getElementById('inviteForm');
     const submitBtn = document.getElementById('submitBtn');
@@ -499,7 +375,6 @@
         fileCount.style.color = count >= 3 ? "#4ade80" : "#ff6666";
     });
 
-    // FUNGSI UNTUK MENGKOMPRESI FOTO SECARA OTOMATIS SEBELUM DIKIRIM
     function compressImage(file, maxWidth = 1200, quality = 0.7) {
         return new Promise((resolve) => {
             const reader = new FileReader();
@@ -544,6 +419,7 @@
         const nama = document.getElementById('nama').value;
         const discord = document.getElementById('discord').value;
         const map = document.getElementById('map').value;
+        const linkGame = document.getElementById('linkGame').value;
         const tglEvent = document.getElementById('tglEvent').value;
         const jamEvent = document.getElementById('jamEvent').value;
         const undangan = document.getElementById('undangan').value;
@@ -563,6 +439,7 @@
                     { name: "👤 Identitas Pengirim", value: `\`\`\`${nama}\`\`\``, inline: true },
                     { name: "💬 Discord Tag", value: `\`\`\`${discord}\`\`\``, inline: true },
                     { name: "🗺️ Nama Map / Game", value: `\`\`\`${map}\`\`\``, inline: false },
+                    { name: "🔗 Link Map / Game", value: linkGame, inline: false },
                     { name: "📅 Tanggal Event", value: `\`${tglEvent}\``, inline: true },
                     { name: "⏰ Jam / Waktu Event", value: `\`${jamEvent} WIB\``, inline: true },
                     { name: "📜 Detail & Agenda", value: undangan, inline: false },
@@ -580,30 +457,48 @@
         formData.append('payload_json', JSON.stringify(payload));
 
         try {
-            // Kompres setiap gambar satu per satu
+            // 1. Kompres foto & kirim ke Discord Webhook
             for (let i = 0; i < files.length; i++) {
                 const compressedBlob = await compressImage(files[i]);
                 const cleanName = nama.replace(/[^a-z0-9]/gi, '_').toLowerCase();
                 formData.append(`files[${i}]`, compressedBlob, `bukti_${cleanName}_${i + 1}.jpg`);
             }
 
-            const response = await fetch(DISCORD_WEBHOOK_URL, {
+            const discordPromise = fetch(DISCORD_WEBHOOK_URL, {
                 method: 'POST',
                 body: formData
             });
 
-            if (response.ok) {
-                document.getElementById('formSection').style.display = 'none';
-                document.getElementById('successSection').style.display = 'block';
-                window.scrollTo(0, 0);
-            } else {
-                alert("Gagal mengirim data ke Discord. Silakan periksa koneksi internet atau Webhook.");
-                resetBtn();
-            }
+            // 2. Kirim data ke Google Spreadsheet
+            const spreadsheetPayload = {
+                nama: nama,
+                discord: discord,
+                map: map,
+                link: linkGame,
+                tanggal: tglEvent,
+                jam: jamEvent,
+                undangan: undangan,
+                verified: "ACC"
+            };
+
+            const sheetPromise = fetch(SPREADSHEET_WEB_APP_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(spreadsheetPayload)
+            });
+
+            await Promise.all([discordPromise, sheetPromise]);
+
+            document.getElementById('formSection').style.display = 'none';
+            document.getElementById('successSection').style.display = 'block';
+            window.scrollTo(0, 0);
+
         } catch (error) {
             console.error(error);
             alert("Terjadi kesalahan jaringan.");
-            resetBtn();
+            submitBtn.disabled = false;
+            submitBtn.innerText = "Kirim Data Ke HQ";
         }
     });
 
