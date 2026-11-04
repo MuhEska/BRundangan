@@ -1,512 +1,434 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Undangan Event - Brebes Roblox Community</title>
-    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary-red: #ff0000;
-            --dark-red: #8b0000;
-            --bg-dark: #0a0a0a;
-            --card-bg: #161616;
-            --text-light: #f1f5f9;
-            --text-gray: #a1a1aa;
-            --glow: 0 0 15px rgba(255, 0, 0, 0.7);
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b13">
+<title>Brebes Roblox — Event Request HQ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{--bg:#090b13;--surface:#101522;--surface2:#151c2b;--line:rgba(255,85,85,.18);--muted:#8995aa;--text:#f4f7fc;--red:#ff3b5c;--dark-red:#990f26;--cyan:#62e5ed;--green:#5ee0b0;--gold:#f59e0b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 12% 12%,rgba(255,59,92,.15),transparent 33%),radial-gradient(ellipse at 88% 82%,rgba(245,158,11,.08),transparent 30%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:auto,auto,42px 42px,42px 42px;mask-image:linear-gradient(#000,transparent 95%)}
+.ambient{position:fixed;width:430px;height:430px;border-radius:50%;filter:blur(100px);opacity:.15;pointer-events:none;z-index:0}.ambient.one{background:var(--dark-red);top:-220px;left:-170px}.ambient.two{background:var(--gold);right:-250px;bottom:-220px}
+.page{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:42px 22px}
+.layout{width:min(1160px,100%);display:grid;grid-template-columns:minmax(300px,.82fr) minmax(520px,1.18fr);border:1px solid var(--line);border-radius:28px;overflow:hidden;background:rgba(14,19,31,.88);box-shadow:0 35px 100px rgba(0,0,0,.6);backdrop-filter:blur(22px);animation:appear .65s ease both}
+.brand{position:relative;min-height:790px;padding:42px 38px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:linear-gradient(155deg,rgba(70,12,24,.8),rgba(17,27,47,.93) 48%,rgba(13,21,36,.98))}
+.brand:before{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(255,59,92,.18);border-radius:50%;right:-210px;top:120px;box-shadow:0 0 0 45px rgba(255,59,92,.025),0 0 0 90px rgba(255,59,92,.02)}
+.brand:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,92,.26),transparent 68%);right:-80px;top:210px}
+.brand-top,.brand-bottom,.brand-copy{position:relative;z-index:1}
+.brand-top{display:flex;align-items:center;gap:12px}
+.brand-logo{width:48px;height:48px;border-radius:15px;object-fit:cover;border:1px solid rgba(255,255,255,.2);background:#17213b;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.brand-mini{font:700 12px "Space Grotesk",sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#ffe1e6}
+.brand-mini span{display:block;color:#b4858d;font:600 9px "DM Sans",sans-serif;letter-spacing:2px;margin-top:4px}
+.brand-copy{margin-top:50px}
+.kicker{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,90,115,.28);background:rgba(255,59,92,.1);border-radius:99px;padding:8px 14px;color:#ffc2cc;font-size:10px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 12px var(--red)}
+h1{font:700 clamp(36px,4vw,52px)/.98 "Space Grotesk",sans-serif;letter-spacing:-2.5px;margin:18px 0 14px}
+h1 span{display:block;background:linear-gradient(100deg,#fff 5%,#ffc2cb 48%,#ff4d6d 92%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.lead{max-width:350px;color:#caaaaf;font-size:13px;line-height:1.8;margin:0}
+.brand-line{width:58px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--red),var(--gold));margin:20px 0}
+.perks{display:grid;gap:10px;margin-top:18px}
+.perk{display:flex;align-items:center;gap:12px;color:#e0c4c8;font-size:11.5px}
+.perk-icon{width:28px;height:28px;display:grid;place-items:center;border:1px solid rgba(255,157,175,.2);background:rgba(255,59,92,.1);border-radius:8px;color:#ffa9b8;font-size:11px}
+.tiktok-btn{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:11px 16px;border-radius:12px;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.15);color:#fff;text-decoration:none;font:700 11px "Space Grotesk",sans-serif;letter-spacing:1px;transition:0.3s ease}
+.tiktok-btn:hover{background:var(--red);border-color:var(--red);box-shadow:0 8px 20px rgba(255,59,92,.4);transform:translateY(-2px)}
+.brand-bottom{color:#9b7379;font-size:10px;letter-spacing:1.3px;text-transform:uppercase;margin-top:18px}
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Poppins', sans-serif;
-        }
+.form-side{padding:42px clamp(25px,4vw,54px);background:linear-gradient(145deg,rgba(17,23,37,.97),rgba(12,17,28,.98))}
+.form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;margin-bottom:18px}
+.form-head h2{font:700 24px "Space Grotesk",sans-serif;letter-spacing:-.7px;margin:0 0 5px}
+.form-head p{color:var(--muted);font-size:11.5px;margin:0;line-height:1.5}
+.step{white-space:nowrap;color:#ff9eb0;border:1px solid rgba(255,113,138,.2);background:rgba(255,113,138,.08);padding:7px 10px;border-radius:9px;font-size:9.5px;font-weight:700;letter-spacing:1px}
 
-        body {
-            background: var(--bg-dark);
-            background-image: 
-                radial-gradient(at 10% 10%, rgba(139, 0, 0, 0.3) 0px, transparent 50%),
-                radial-gradient(at 90% 90%, rgba(255, 0, 0, 0.15) 0px, transparent 50%);
-            color: var(--text-light);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 1.5rem;
-        }
+/* SELECTOR PILIHAN JALUR */
+.tier-selector{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.tier-card{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.02);border-radius:14px;padding:14px;cursor:pointer;transition:all .25s ease;text-align:left;position:relative}
+.tier-card:hover{border-color:rgba(255,59,92,.4);background:rgba(255,59,92,.04)}
+.tier-card.active{border-color:var(--red);background:rgba(255,59,92,.1);box-shadow:0 0 20px rgba(255,59,92,.15)}
+.tier-card.active.paid{border-color:var(--gold);background:rgba(245,158,11,.1);box-shadow:0 0 20px rgba(245,158,11,.15)}
+.tier-title{font:700 12.5px "Space Grotesk",sans-serif;color:#fff;margin-bottom:3px;display:flex;align-items:center;justify-content:space-between}
+.tier-desc{font-size:10px;color:var(--muted);line-height:1.4}
+.tier-price{display:inline-block;margin-top:6px;font:700 11px "Space Grotesk",sans-serif;color:var(--gold);background:rgba(245,158,11,.15);padding:2px 8px;border-radius:6px;border:1px solid rgba(245,158,11,.3)}
 
-        .container {
-            background: var(--card-bg);
-            border: 2px solid var(--primary-red);
-            border-radius: 20px;
-            padding: 2.5rem;
-            max-width: 600px;
-            width: 100%;
-            box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
-            position: relative;
-            overflow: hidden;
-        }
+.alert{display:flex;gap:12px;padding:13px 15px;margin-bottom:18px;border:1px solid rgba(255,85,85,.25);border-radius:13px;background:rgba(255,59,92,.06);color:#e2c5cb;font-size:11px;line-height:1.6}
+.alert.paid-alert{border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.06);color:#fde68a}
+.alert b{display:block;color:#ffb3c1;font:700 11.5px "Space Grotesk",sans-serif;margin-bottom:2px}
+.alert.paid-alert b{color:#fbbf24}
+.alert-icon{font-size:15px;color:var(--red)}
+.alert.paid-alert .alert-icon{color:var(--gold)}
 
-        .container::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100px;
-            height: 100px;
-            background: linear-gradient(135deg, var(--primary-red) 0%, transparent 100%);
-            clip-path: polygon(0 0, 100% 0, 0 100%);
-            opacity: 0.5;
-        }
+.section-title{display:flex;align-items:center;gap:11px;margin:18px 0 10px;color:#f5dce0;font:700 10px "Space Grotesk",sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.section-title:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+.section-number{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:rgba(255,59,92,.15);border:1px solid rgba(255,59,92,.25);color:#ffb8c4;font-size:9.5px}
 
-        .header {
-            text-align: center;
-            margin-bottom: 2rem;
-            position: relative;
-            z-index: 1;
-        }
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.field{margin-bottom:13px;min-width:0}
+.field.full{grid-column:1/-1}
+label{display:block;color:#d8bac0;font-size:11px;font-weight:700;margin-bottom:6px}
+label i{color:var(--red);margin-right:4px}
+.req{color:var(--red)}
 
-        .header h1 {
-            font-family: 'Oxanium', sans-serif;
-            background: linear-gradient(180deg, #ffffff 0%, #ffcccc 50%, var(--primary-red) 100%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            font-size: 2.8rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.8));
-            line-height: 1.1;
-        }
+input,textarea{width:100%;border:1px solid rgba(204,157,165,.15);border-radius:10px;background:rgba(5,9,17,.56);color:#f3f6fc;padding:11px 14px;font:500 12px "DM Sans",sans-serif;outline:none;transition:border .2s,background .2s,box-shadow .2s}
+input{height:43px}
+textarea{min-height:80px;resize:vertical;line-height:1.6}
+input::placeholder,textarea::placeholder{color:#7c5960}
+input:focus,textarea:focus{border-color:rgba(255,59,92,.65);background:rgba(23,5,12,.88);box-shadow:0 0 0 3px rgba(255,59,92,.12)}
+input[type="date"]::-webkit-calendar-picker-indicator,input[type="time"]::-webkit-calendar-picker-indicator{filter:invert(1) sepia(1) saturate(5) hue-rotate(-50deg);cursor:pointer}
 
-        .header p {
-            color: var(--text-gray);
-            font-size: 1rem;
-            margin-top: 0.8rem;
-            font-weight: 500;
-            letter-spacing: 1px;
-        }
+input[type="file"]{padding:8px;border-style:dashed;cursor:pointer;height:auto}
+input[type="file"]::-webkit-file-upload-button{background:var(--dark-red);border:1px solid var(--red);color:#fff;padding:5px 10px;border-radius:6px;font-weight:700;font-size:10px;cursor:pointer;font-family:'Space Grotesk',sans-serif;text-transform:uppercase}
 
-        .tiktok-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: transparent;
-            border: 2px solid var(--primary-red);
-            color: var(--primary-red);
-            font-weight: 700;
-            font-size: 0.9rem;
-            padding: 8px 18px;
-            border-radius: 5px;
-            text-decoration: none;
-            margin-top: 15px;
-            transition: 0.3s ease-in-out;
-            font-family: 'Oxanium', sans-serif;
-            text-transform: uppercase;
-        }
+.qris-container{background:rgba(0,0,0,.4);border:1px dashed rgba(245,158,11,.4);border-radius:10px;padding:14px;text-align:center;margin-bottom:12px}
+.qris-img{max-width:160px;width:100%;border-radius:6px;border:2px solid #f59e0b;background:#fff;padding:4px;margin-bottom:10px;display:block;margin-left:auto;margin-right:auto}
+.btn-download-qris{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(105deg,#d97706,#f59e0b);color:#fff;text-decoration:none;font:700 10.5px "Space Grotesk",sans-serif;padding:7px 14px;border-radius:6px;transition:0.2s;box-shadow:0 4px 12px rgba(245,158,11,.3)}
+.btn-download-qris:hover{filter:brightness(1.1);transform:translateY(-1px)}
 
-        .tiktok-badge:hover {
-            background: var(--primary-red);
-            color: #fff;
-            box-shadow: var(--glow);
-            transform: translateY(-2px);
-        }
+.hint{font-size:10px;color:#b07a83;margin-top:4px;display:flex;align-items:center;gap:4px}
+.file-count-info{font-size:10.5px;margin-top:5px;color:#8995aa;font-weight:700;font-family:'Space Grotesk',sans-serif}
 
-        .info-card {
-            background: rgba(255, 0, 0, 0.05);
-            border: 1px solid rgba(255, 0, 0, 0.3);
-            border-left: 4px solid var(--primary-red);
-            border-radius: 12px;
-            padding: 1.2rem;
-            margin-bottom: 2rem;
-        }
+.submit{width:100%;height:48px;border:0;border-radius:11px;background:linear-gradient(105deg,#cc0029,#ff3b5c 55%,#99001f);color:white;font:700 12px "Space Grotesk",sans-serif;letter-spacing:1.2px;cursor:pointer;box-shadow:0 9px 25px rgba(255,59,92,.3);transition:transform .2s,filter .2s,box-shadow .2s;margin-top:8px}
+.submit.paid-btn{background:linear-gradient(105deg,#d97706,#f59e0b 55%,#b45309);box-shadow:0 9px 25px rgba(245,158,11,.3)}
+.submit:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.1);box-shadow:0 13px 30px rgba(255,59,92,.45)}
+.submit.paid-btn:hover:not(:disabled){box-shadow:0 13px 30px rgba(245,158,11,.45)}
+.submit:disabled{opacity:.55;cursor:wait}
 
-        .info-card h3 {
-            font-family: 'Oxanium', sans-serif;
-            color: #fff;
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 0.8rem;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            text-transform: uppercase;
-        }
+.status{display:none;margin-top:12px;padding:12px 14px;border-radius:10px;font-size:11px;line-height:1.6}
+.status.show{display:block;animation:appear .3s ease}.status.info{color:#b8f3f6;background:rgba(98,229,237,.07);border:1px solid rgba(98,229,237,.2)}.status.error{color:#ffc4ce;background:rgba(255,130,151,.07);border:1px solid rgba(255,130,151,.2)}
 
-        .info-card h3 i { color: var(--primary-red); }
-        .info-card ul { list-style: none; padding-left: 0; }
-        .info-card ul li { position: relative; padding-left: 1.5rem; margin-bottom: 0.6rem; font-size: 0.88rem; color: #e2e8f0; line-height: 1.5; }
-        .info-card ul li::before { content: '➢'; position: absolute; left: 0; color: var(--primary-red); font-weight: bold; }
-        .info-card ul li strong { color: #fff; }
+.result{display:none;text-align:center;padding:55px 10px 35px;animation:appear .4s ease}
+.result-icon{width:72px;height:72px;border-radius:22px;margin:0 auto 20px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(255,59,92,.15),rgba(153,15,38,.25));border:1px solid rgba(255,132,150,.3);font-size:29px;color:var(--red)}
+.result h2{font:700 27px "Space Grotesk",sans-serif;margin:0 0 9px}.result p{font-size:12px;line-height:1.8;color:var(--muted);margin:0 auto 23px;max-width:390px}
 
-        .info-card .highlight-text {
-            background: rgba(139, 0, 0, 0.3);
-            border: 1px dashed var(--primary-red);
-            padding: 8px 12px;
-            border-radius: 6px;
-            font-size: 0.83rem;
-            color: #ffcccc;
-            margin-top: 10px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
+.notice-box{background:rgba(255,59,92,.08);border:1px dashed rgba(255,59,92,.3);padding:18px;border-radius:12px;font-size:11px;color:#ffd6dc;margin:20px 0 25px;text-align:left;line-height:1.7}
+.notice-box.paid-notice{background:rgba(245,158,11,.08);border-color:rgba(245,158,11,.3);color:#fef3c7}
+.notice-box ul{margin-left:18px;margin-top:6px}
 
-        .form-group { margin-bottom: 1.8rem; position: relative; }
-        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.foot{border-top:1px solid var(--line);padding-top:15px;margin-top:18px;text-align:center;color:#8a6368;font-size:9px;letter-spacing:1.3px}
 
-        label {
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            font-size: 0.95rem;
-            font-weight: 600;
-            margin-bottom: 0.8rem;
-            color: var(--text-light);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-family: 'Oxanium', sans-serif;
-        }
-
-        label i { color: var(--primary-red); font-size: 1.1rem; }
-
-        input[type="text"], input[type="date"], input[type="time"], textarea, input[type="file"] {
-            width: 100%;
-            padding: 1.1rem;
-            background: rgba(0, 0, 0, 0.5);
-            border: 1px solid #333;
-            border-left: 3px solid #333;
-            border-radius: 8px;
-            color: #fff;
-            font-size: 1rem;
-            outline: none;
-            transition: 0.3s;
-        }
-
-        input[type="date"]::-webkit-calendar-picker-indicator, input[type="time"]::-webkit-calendar-picker-indicator {
-            filter: invert(1) sepia(1) saturate(5) hue-rotate(-50deg);
-            cursor: pointer;
-        }
-
-        input:focus, textarea:focus {
-            border-color: var(--primary-red);
-            border-left: 3px solid var(--primary-red);
-            background: rgba(139, 0, 0, 0.1);
-            box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
-        }
-
-        textarea { resize: vertical; min-height: 120px; }
-        input[type="file"] { padding: 0.9rem; border-style: dashed; cursor: pointer; }
-
-        input[type="file"]::-webkit-file-upload-button {
-            background: var(--dark-red);
-            border: 1px solid var(--primary-red);
-            color: #fff;
-            padding: 0.7rem 1.4rem;
-            border-radius: 4px;
-            font-weight: 600;
-            cursor: pointer;
-            text-transform: uppercase;
-            font-family: 'Oxanium', sans-serif;
-            transition: 0.3s;
-        }
-
-        input[type="file"]::-webkit-file-upload-button:hover {
-            background: var(--primary-red);
-            box-shadow: var(--glow);
-        }
-
-        .hint { font-size: 0.8rem; color: #ff9999; margin-top: 0.8rem; font-weight: 500; display: flex; align-items: start; gap: 5px; }
-        .file-count-info { font-size: 0.9rem; margin-top: 0.8rem; color: var(--text-gray); font-weight: 600; font-family: 'Oxanium', sans-serif; }
-
-        button#submitBtn {
-            width: 100%;
-            padding: 1.3rem;
-            background: linear-gradient(135deg, var(--dark-red) 0%, var(--primary-red) 100%);
-            border: none;
-            border-radius: 8px;
-            color: #fff;
-            font-size: 1.2rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            cursor: pointer;
-            transition: 0.3s;
-            margin-top: 1rem;
-            font-family: 'Oxanium', sans-serif;
-            letter-spacing: 2px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        button#submitBtn:hover { box-shadow: var(--glow); transform: scale(1.01); }
-        button:disabled { background: #444 !important; border: 1px solid #555 !important; color: #888 !important; cursor: not-allowed; box-shadow: none !important; transform: none !important; }
-
-        #successSection { display: none; text-align: center; padding: 2rem 0; animation: glitchIn 0.5s ease; }
-        .success-icon { font-size: 80px; color: #fff; margin-bottom: 20px; text-shadow: var(--glow); animation: pulse 2s infinite; }
-        .notice-box { background: rgba(139, 0, 0, 0.15); border: 1px solid var(--primary-red); padding: 20px; border-radius: 12px; font-size: 0.9rem; color: #ffcccc; margin: 30px 0; text-align: left; line-height: 1.7; }
-        .form-footer { margin-top: 2.5rem; text-align: center; border-top: 1px solid #333; padding-top: 1.5rem; }
-        .social-link { color: var(--text-gray); text-decoration: none; font-weight: 500; font-size: 0.9rem; transition: 0.3s; }
-        .social-link:hover { color: var(--primary-red); text-shadow: 0 0 5px var(--primary-red); }
-
-        @keyframes glitchIn { 0% { opacity: 0; transform: translateY(10px); } 100% { opacity: 1; transform: translateY(0); } }
-        @keyframes pulse { 0% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.05); opacity: 0.8; } 100% { transform: scale(1); opacity: 1; } }
-        @media (max-width: 600px) { body { padding: 1rem; } .container { padding: 1.5rem; border-radius: 12px; } .header h1 { font-size: 2rem; } .form-row { grid-template-columns: 1fr; } }
-    </style>
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.layout{grid-template-columns:1fr;max-width:650px}.brand{min-height:0;padding:27px 30px 30px}.brand-copy{margin-top:25px}.brand-copy h1{font-size:36px}.brand-bottom{margin-top:18px}.perks{grid-template-columns:1fr 1fr}.form-side{padding:34px 30px}}
+@media(max-width:520px){.page{padding:12px}.layout{border-radius:20px}.brand{padding:22px 22px 24px}.brand-copy{margin-top:18px}.brand-copy h1{font-size:32px;letter-spacing:-1px}.lead{font-size:12px}.perks{grid-template-columns:1fr;gap:8px}.form-side{padding:27px 20px}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
 </head>
 <body>
+<div class="ambient one"></div><div class="ambient two"></div>
+<main class="page">
+  <div class="layout">
+    <aside class="brand">
+      <div class="brand-top">
+        <img class="brand-logo" src="BR.png" alt="Brebes Roblox" onerror="this.style.visibility='hidden'">
+        <div class="brand-mini">BREBES ROBLOX<span>HQ EVENT NETWORK</span></div>
+      </div>
+      <div class="brand-copy">
+        <div class="kicker"><span class="live-dot"></span> PILIH JALUR EVENT KAMU</div>
+        <h1>Event Request<br><span>System.</span></h1>
+        <p class="lead">Undang komunitas Brebes Roblox meramaikan map kalian. Pilih jalur Free dengan syarat follow TikTok, atau jalur Berbayar (Rp 200.000) dengan bonus konten video HD eksklusif!</p>
+        <div class="brand-line"></div>
+        <div class="perks">
+          <div class="perk"><span class="perk-icon"><i class="fas fa-gift"></i></span> Jalur Free (Syarat Follow TikTok)</div>
+          <div class="perk"><span class="perk-icon"><i class="fas fa-crown"></i></span> Jalur Berbayar Rp 200.000 (Bonus HD)</div>
+          <div class="perk"><span class="perk-icon"><i class="fas fa-users"></i></span> Peramai Komunitas Active Player</div>
+          <div class="perk"><span class="perk-icon"><i class="fas fa-check-circle"></i></span> Verifikasi Cepat oleh Admin HQ</div>
+        </div>
+        <a href="https://www.tiktok.com/@brebesroblox" target="_blank" rel="noopener noreferrer" class="tiktok-btn">
+          <i class="fab fa-tiktok"></i> Cek Profil TikTok Brebes Roblox
+        </a>
+      </div>
+      <div class="brand-bottom">BREBES ROBLOX COMMUNITY &nbsp;·&nbsp; OFFICIAL EVENT HQ</div>
+    </aside>
 
-<div class="container">
-    <div id="formSection">
-        <div class="header">
-            <h1>Brebes Roblox</h1>
-            <p>HQ EVENT REQUEST FORM</p>
-            <a href="https://www.tiktok.com/@brebesroblox" target="_blank" class="tiktok-badge">
-                <i class="fab fa-tiktok"></i> @BrebesRoblox TikTok
-            </a>
+    <section class="form-side">
+      <div id="formContainer">
+        <div class="form-head">
+          <div><h2 id="formTitle">Pilih Jalur Event</h2><p id="formSub">Silakan pilih kategori pendaftaran di bawah ini.</p></div>
+          <div class="step" id="stepBadge">SELECT TIER</div>
         </div>
 
-        <div class="info-card">
-            <h3><i class="fas fa-bullhorn"></i> PENTING & GRATIS 100%!</h3>
-            <ul>
-                <li>Undang komunitas <strong>Brebes Roblox</strong> untuk meramaikan map kalian secara <strong>GRATIS tanpa dipungut biaya sepeser pun!</strong></li>
-                <li><strong>Syarat Mudah:</strong> Cukup follow akun TikTok official Brebes Roblox minimal dari <strong>3 akun TikTok berbeda</strong> (boleh lebih).</li>
-                <li><strong>Saling Menguntungkan:</strong> Kami datang meramaikan & buat konten seru di map kalian, kalian bantu dukung berkembangnya media sosial kami!</li>
-            </ul>
-            <div class="highlight-text">
-                <i class="fas fa-fire"></i>
-                <span><strong>TIPS ACC CEPAT:</strong> Ajak seluruh Owner, Developer, dan Staff Admin dari map kalian buat ikutan follow. <strong>Semakin banyak foto bukti follow yang dikirim, semakin besar peluang diapprove oleh Admin!</strong> 🔥</span>
-            </div>
+        <!-- PILIHAN TIER JALUR -->
+        <div class="tier-selector">
+          <div class="tier-card active" id="cardFree" onclick="switchTier('free')">
+            <div class="tier-title">🎁 Jalur Free <i class="fas fa-check-circle" style="color:var(--red)"></i></div>
+            <div class="tier-desc">Wajib follow min. 3 akun TikTok Brebes Roblox.</div>
+            <span class="tier-price" style="color:var(--cyan); background:rgba(98,229,237,.15); border-color:rgba(98,229,237,.3)">GRATIS</span>
+          </div>
+          <div class="tier-card" id="cardPaid" onclick="switchTier('paid')">
+            <div class="tier-title">👑 Jalur VIP <i class="fas fa-crown" style="color:var(--gold)"></i></div>
+            <div class="tier-desc">Tanpa follow. Dapat 1 konten video HD di TikTok kami.</div>
+            <span class="tier-price">Rp 200.000</span>
+          </div>
+        </div>
+
+        <!-- ALERT INFO FREE -->
+        <div class="alert" id="alertFree">
+          <span class="alert-icon"><i class="fas fa-fire"></i></span>
+          <div>
+            <b>Syarat &amp; Ketentuan Jalur Free</b>
+            Cukup follow TikTok @brebesroblox dari minimal 3 akun berbeda dan unggah screenshot bukti follow pada form di bawah.
+          </div>
+        </div>
+
+        <!-- ALERT INFO BERBAYAR -->
+        <div class="alert paid-alert" id="alertPaid" style="display: none;">
+          <span class="alert-icon"><i class="fas fa-star"></i></span>
+          <div>
+            <b>Keuntungan Jalur Berbayar — Rp 200.000 (VIP Konten)</b>
+            Tidak perlu follow akun! Kamu akan mendapatkan 1 konten video berstandar tinggi (HD) yang diposting di TikTok resmi Brebes Roblox.
+          </div>
         </div>
 
         <form id="inviteForm">
-            <div class="form-group">
-                <label for="nama"><i class="fas fa-user-ninja"></i> Identitas Pengirim</label>
-                <input type="text" id="nama" placeholder="Nama Lengkap / Username Roblox" required>
+          <input type="hidden" id="tierType" value="free">
+
+          <div class="section-title"><span class="section-number">01</span> Data Pengirim &amp; Game</div>
+          <div class="grid">
+            <div class="field"><label for="nama"><i class="fas fa-user-ninja"></i> Identitas Pengirim <span class="req">*</span></label><input id="nama" maxlength="80" placeholder="Nama / Roblox Username" required></div>
+            <div class="field"><label for="discord"><i class="fab fa-discord"></i> Discord Tag <span class="req">*</span></label><input id="discord" maxlength="80" placeholder="Contoh: budi.rbx" required></div>
+            <div class="field"><label for="map"><i class="fas fa-vr-cardboard"></i> Nama Map / Game <span class="req">*</span></label><input id="map" maxlength="100" placeholder="Contoh: Proyek Brebes [BETA]" required></div>
+            <div class="field"><label for="linkGame"><i class="fas fa-link"></i> Link Game Roblox <span class="req">*</span></label><input id="linkGame" type="url" maxlength="200" placeholder="https://www.roblox.com/games/..." required></div>
+          </div>
+
+          <div class="section-title"><span class="section-number">02</span> Jadwal &amp; Bukti Verifikasi</div>
+          <div class="grid">
+            <div class="field"><label for="tglEvent"><i class="fas fa-calendar-day"></i> Tanggal Event <span class="req">*</span></label><input id="tglEvent" type="date" required></div>
+            <div class="field"><label for="jamEvent"><i class="fas fa-clock"></i> Waktu / Jam (WIB) <span class="req">*</span></label><input id="jamEvent" type="time" required></div>
+            <div class="field full"><label for="undangan"><i class="fas fa-file-signature"></i> Deskripsi &amp; Agenda Event <span class="req">*</span></label><textarea id="undangan" maxlength="1000" placeholder="Jelaskan detail acara, kegiatan, atau pesan khusus..." required></textarea></div>
+            
+            <!-- KONDISIONAL UPLOAD FILE -->
+            <div class="field full" id="uploadGroupFree">
+              <label for="buktiFree"><i class="fas fa-images"></i> Bukti Follow TikTok (Min. 3 Foto) <span class="req">*</span></label>
+              <input type="file" id="buktiFree" accept="image/*" multiple>
+              <div class="hint"><i class="fas fa-info-circle"></i> Gunakan Ctrl/Shift di PC atau pilih beberapa foto sekaligus di HP.</div>
+              <div id="fileCountFree" class="file-count-info">Berkas terpilih: 0 / minimal 3</div>
             </div>
 
-            <div class="form-group">
-                <label for="discord"><i class="fab fa-discord"></i> Discord Tag (Kritis)</label>
-                <input type="text" id="discord" placeholder="Contoh: budi.rbx" required>
-            </div>
+            <div class="field full" id="uploadGroupPaid" style="display: none;">
+              <label for="buktiPaid"><i class="fas fa-receipt"></i> Pembayaran QRIS &amp; Bukti Transfer (Rp 200.000) <span class="req">*</span></label>
+              
+              <!-- TAMPILAN QRIS PEMBAYARAN + TOMBOL DOWNLOAD -->
+              <div class="qris-container">
+                <p style="font-size: 11px; color: #fde68a; margin-bottom: 8px; font-weight: bold;"><i class="fas fa-qrcode"></i> Scan atau Unduh QRIS di bawah ini untuk transfer Rp 200.000:</p>
+                <!-- Ganti URL_FOTO_QRIS_KAMU_DISINI dengan link gambar QRIS kamu -->
+                <img src="./qris.jpg" id="qrisImage" alt="QRIS Pembayaran Brebes Roblox" class="qris-img">
+                <br>
+                <a href="./qris.jpg" id="downloadQrisBtn" download="QRIS_BrebesRoblox_200k.jpg" class="btn-download-qris" target="_blank">
+                  <i class="fas fa-download"></i> Unduh Foto QRIS
+                </a>
+                <p style="font-size: 10px; color: var(--muted); margin-top: 8px;">(Mendukung GoPay, OVO, DANA, BCA, QRIS All Payment)</p>
+              </div>
 
-            <div class="form-group">
-                <label for="map"><i class="fas fa-vr-cardboard"></i> Nama Map / Game Roblox</label>
-                <input type="text" id="map" placeholder="Contoh: Proyek Brebes Selatan [BETA]" required>
+              <input type="file" id="buktiPaid" accept="image/*">
+              <div class="hint"><i class="fas fa-info-circle"></i> Unggah screenshot bukti transfer berhasil sebesar Rp 200.000.</div>
+              <div id="fileCountPaid" class="file-count-info">Berkas terpilih: 0 / 1</div>
             </div>
+          </div>
 
-            <div class="form-group">
-                <label for="linkGame"><i class="fas fa-link"></i> Link Map / Game Roblox</label>
-                <input type="text" id="linkGame" placeholder="https://www.roblox.com/games/..." required>
-            </div>
-
-            <div class="form-group form-row">
-                <div>
-                    <label for="tglEvent"><i class="fas fa-calendar-day"></i> Tanggal Event</label>
-                    <input type="date" id="tglEvent" required>
-                </div>
-                <div>
-                    <label for="jamEvent"><i class="fas fa-clock"></i> Waktu / Jam Event</label>
-                    <input type="time" id="jamEvent" required>
-                </div>
-            </div>
-
-            <div class="form-group">
-                <label for="undangan"><i class="fas fa-file-signature"></i> Deskripsi & Tujuan Undangan</label>
-                <textarea id="undangan" placeholder="Sebutkan detail acara, agenda kegiatan, atau pesan khusus..." required></textarea>
-            </div>
-
-            <div class="form-group">
-                <label for="bukti"><i class="fas fa-cloud-upload-alt"></i> Bukti Follow (Minimal 3 Foto/3 Akun)</label>
-                <input type="file" id="bukti" accept="image/*" multiple required>
-                <div class="hint">
-                    <i class="fas fa-exclamation-triangle"></i>
-                    <span>Tahan Ctrl/Shift (PC) atau pilih beberapa foto sekaligus di HP.</span>
-                </div>
-                <div id="fileCount" class="file-count-info"><i class="fas fa-images"></i> Berkas terpilih: 0 / 3</div>
-            </div>
-
-            <button type="submit" id="submitBtn">Kirim Data Ke HQ</button>
+          <button class="submit" id="submitBtn" type="submit">KIRIM PENGAJUAN FREE &nbsp; ↗</button>
+          <div class="status" id="status" role="status" aria-live="polite"></div>
         </form>
+      </div>
 
-        <div class="form-footer">
-            <a href="https://www.tiktok.com/@brebesroblox" target="_blank" class="social-link">
-                <i class="fab fa-tiktok"></i> Official Brebes Roblox TikTok Community
-            </a>
-        </div>
-    </div>
-
-    <div id="successSection">
-        <div class="success-icon"><i class="fas fa-check-circle"></i></div>
-        <h2 style="color: #fff; font-family: 'Oxanium', sans-serif; font-weight: 800; margin-bottom: 10px; text-transform: uppercase;">UNDANGAN TERKIRIM</h2>
-        <p style="color: var(--text-gray); font-size: 1rem; line-height: 1.6;">
-            Pengajuan event kamu beserta tanggal pelaksanaan telah terdaftar di sistem.
-        </p>
+      <section class="result" id="successSection">
+        <div class="result-icon" id="successIcon"><i class="fas fa-check-circle"></i></div>
+        <h2 id="successTitle">Undangan Terkirim!</h2>
+        <p id="successDesc">Pengajuan event kamu telah terdaftar di sistem HQ Brebes Roblox.</p>
         
-        <div class="notice-box">
-            <p style="font-family: 'Oxanium', sans-serif; font-weight: 700; color: #fff; text-transform: uppercase; margin-bottom: 10px;">📋 PROSES VERIFIKASI:</p>
-            <ul style="margin-left: 20px; color: #ffcccc;">
-                <li>Admin akan mengecek kesesuaian <strong>Tanggal & Jam Event</strong> serta 3 foto bukti follow kamu.</li>
-                <li>Pemberitahuan hasil ACC akan dikirim via <strong>Discord Direct Message (DM)</strong>.</li>
-            </ul>
+        <div class="notice-box" id="successNoticeBox">
+          <strong style="color:#fff;"><i class="fas fa-tasks"></i> PROSES VERIFIKASI ADMIN:</strong>
+          <ul id="successNoticeList">
+            <li>Admin akan mengecek kesesuaian Tanggal, Jam Event, dan bukti follow.</li>
+            <li>Hasil keputusan (ACC) akan dikabarkan langsung via <strong>Discord Direct Message (DM)</strong>.</li>
+          </ul>
         </div>
 
-        <button onclick="location.reload()" style="background: #333; border: 1px solid #444; color: #aaa; font-family: 'Oxanium', sans-serif; text-transform: uppercase; padding: 1rem; border-radius: 4px; cursor: pointer; width: 100%;">Buat Pengajuan Lain</button>
-    </div>
-</div>
+        <button class="submit" onclick="location.reload()" type="button">BUAT PENGAJUAN LAIN ↗</button>
+      </section>
+
+      <div class="foot">COMMUNITY POWERED &nbsp;·&nbsp; BREBES ROBLOX EVENT HQ</div>
+    </section>
+  </div>
+</main>
 
 <script>
-    const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1536186652610002974/h5IxlhCBg13Ymtl0hwbIKQNI8HsMpggeJ_TbC-DR1dsByGnE5yEA1Zz5RTfvcxsTwBsM";
-    
-    // URL Google Apps Script Web App Baru
-    const SPREADSHEET_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyzlk8WK_PARNcXllRFGX2tE2JJD1Q8MqJe4NaOOdq5kNRum_psQ_jmrFNtv_nlHPPp/exec";
+// Paste URL /exec dari Deployment Google Apps Script kamu di sini:
+const GOOGLE_APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzZflW6Vsr4nkBSDs4JiRaeiq1OTNiWobz7B7pEz-IjY9AiboZVbf2ZZ0uVhzW2N2hCeA/exec";
 
-    const form = document.getElementById('inviteForm');
-    const submitBtn = document.getElementById('submitBtn');
-    const fileInput = document.getElementById('bukti');
-    const fileCount = document.getElementById('fileCount');
+const form = document.getElementById("inviteForm");
+const submitBtn = document.getElementById("submitBtn");
+const statusBox = document.getElementById("status");
+const tierTypeInput = document.getElementById("tierType");
 
-    fileInput.addEventListener('change', () => {
-        const count = fileInput.files.length;
-        fileCount.innerHTML = `<i class="fas fa-images"></i> Berkas terpilih: ${count} / minimal 3`;
-        fileCount.style.color = count >= 3 ? "#4ade80" : "#ff6666";
-    });
+const cardFree = document.getElementById("cardFree");
+const cardPaid = document.getElementById("cardPaid");
+const alertFree = document.getElementById("alertFree");
+const alertPaid = document.getElementById("alertPaid");
+const uploadGroupFree = document.getElementById("uploadGroupFree");
+const uploadGroupPaid = document.getElementById("uploadGroupPaid");
+const buktiFree = document.getElementById("buktiFree");
+const buktiPaid = document.getElementById("buktiPaid");
+const fileCountFree = document.getElementById("fileCountFree");
+const fileCountPaid = document.getElementById("fileCountPaid");
 
-    function compressImage(file, maxWidth = 1200, quality = 0.7) {
-        return new Promise((resolve) => {
-            const reader = new FileReader();
-            reader.readAsDataURL(file);
-            reader.onload = (e) => {
-                const img = new Image();
-                img.src = e.target.result;
-                img.onload = () => {
-                    const canvas = document.createElement('canvas');
-                    let width = img.width;
-                    let height = img.height;
+const formTitle = document.getElementById("formTitle");
+const formSub = document.getElementById("formSub");
+const stepBadge = document.getElementById("stepBadge");
 
-                    if (width > maxWidth) {
-                        height = Math.round((height * maxWidth) / width);
-                        width = maxWidth;
-                    }
+function switchTier(tier) {
+  tierTypeInput.value = tier;
+  if (tier === 'free') {
+    cardFree.className = "tier-card active";
+    cardPaid.className = "tier-card";
+    alertFree.style.display = "flex";
+    alertPaid.style.display = "none";
+    uploadGroupFree.style.display = "block";
+    uploadGroupPaid.style.display = "none";
+    buktiFree.setAttribute("required", "required");
+    buktiPaid.removeAttribute("required");
+    submitBtn.className = "submit";
+    submitBtn.textContent = "KIRIM PENGAJUAN FREE ↗";
+    formTitle.textContent = "Jalur Free Event";
+    formSub.textContent = "Isi formulir dengan syarat follow TikTok resmi Brebes Roblox.";
+    stepBadge.textContent = "FREE TIER";
+  } else {
+    cardPaid.className = "tier-card active paid";
+    cardFree.className = "tier-card";
+    alertPaid.style.display = "flex";
+    alertFree.style.display = "none";
+    uploadGroupPaid.style.display = "block";
+    uploadGroupFree.style.display = "none";
+    buktiPaid.setAttribute("required", "required");
+    buktiFree.removeAttribute("required");
+    submitBtn.className = "submit paid-btn";
+    submitBtn.textContent = "KIRIM PENGAJUAN VIP — Rp 200.000 ↗";
+    formTitle.textContent = "Jalur Berbayar (VIP Konten)";
+    formSub.textContent = "Dapatkan bonus konten video HD eksklusif diposting di TikTok kami.";
+    stepBadge.textContent = "VIP TIER (Rp 200K)";
+  }
+}
 
-                    canvas.width = width;
-                    canvas.height = height;
+buktiFree.addEventListener("change", () => {
+  const count = buktiFree.files.length;
+  fileCountFree.textContent = `Berkas terpilih: ${count} / minimal 3`;
+  fileCountFree.style.color = count >= 3 ? "#5ee0b0" : "#ff3b5c";
+});
 
-                    const ctx = canvas.getContext('2d');
-                    ctx.drawImage(img, 0, 0, width, height);
+buktiPaid.addEventListener("change", () => {
+  const count = buktiPaid.files.length;
+  fileCountPaid.textContent = `Berkas terpilih: ${count} / 1`;
+  fileCountPaid.style.color = count >= 1 ? "#f59e0b" : "#ff3b5c";
+});
 
-                    canvas.toBlob((blob) => {
-                        resolve(blob);
-                    }, 'image/jpeg', quality);
-                };
-            };
-        });
+function showStatus(message, type) {
+  statusBox.textContent = message;
+  statusBox.className = "status show " + type;
+}
+
+function compressImage(file, maxWidth = 1000, quality = 0.6) {
+  return new Promise((resolve) => {
+    const reader = new FileReader();
+    reader.readAsDataURL(file);
+    reader.onload = (e) => {
+      const img = new Image();
+      img.src = e.target.result;
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        let width = img.width;
+        let height = img.height;
+        if (width > maxWidth) {
+          height = Math.round((height * maxWidth) / width);
+          width = maxWidth;
+        }
+        canvas.width = width;
+        canvas.height = height;
+        const ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0, width, height);
+        resolve(canvas.toDataURL("image/jpeg", quality));
+      };
+    };
+  });
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const tier = tierTypeInput.value;
+  const activeInput = tier === 'free' ? buktiFree : buktiPaid;
+  const files = activeInput.files;
+
+  if (tier === 'free' && files.length < 3) {
+    alert(`⚠️ Minimal 3 Foto!\n\nKamu baru memilih ${files.length} foto bukti follow.`);
+    return;
+  }
+  if (tier === 'paid' && files.length < 1) {
+    alert(`⚠️ Bukti Transfer Wajib!\n\nSilakan unggah screenshot bukti transfer pembayaran.`);
+    return;
+  }
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = "MENGOMPRESI FOTO & MENGIRIM...";
+  showStatus("Proses pengolahan foto & pengiriman data ke HQ. Mohon tunggu...", "info");
+
+  try {
+    const base64Files = [];
+    for (let i = 0; i < files.length; i++) {
+      const compressedDataUrl = await compressImage(files[i]);
+      base64Files.push(compressedDataUrl);
     }
 
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
+    const payload = {
+      tier: tier,
+      nama: document.getElementById("nama").value.trim(),
+      discord: document.getElementById("discord").value.trim(),
+      map: document.getElementById("map").value.trim(),
+      linkGame: document.getElementById("linkGame").value.trim(),
+      tglEvent: document.getElementById("tglEvent").value,
+      jamEvent: document.getElementById("jamEvent").value,
+      undangan: document.getElementById("undangan").value.trim(),
+      images: base64Files
+    };
 
-        const files = fileInput.files;
-
-        if (files.length < 3) {
-            alert(`⚠️ PROTOKOL DITOLAK!\n\nKamu baru memilih ${files.length} foto. Wajib unggah minimal 3 foto bukti follow.`);
-            return;
-        }
-
-        const nama = document.getElementById('nama').value;
-        const discord = document.getElementById('discord').value;
-        const map = document.getElementById('map').value;
-        const linkGame = document.getElementById('linkGame').value;
-        const tglEvent = document.getElementById('tglEvent').value;
-        const jamEvent = document.getElementById('jamEvent').value;
-        const undangan = document.getElementById('undangan').value;
-
-        submitBtn.disabled = true;
-        submitBtn.innerText = "MENGOMPRESI FOTO & MENGIRIM...";
-
-        const formData = new FormData();
-
-        const payload = {
-            username: "HQ EVENT BOT - Brebes Roblox",
-            avatar_url: "https://i.imgur.com/83pM34z.png",
-            embeds: [{
-                title: "🚨 PENGAJUAN EVENT / MAP BARU 🚨",
-                color: 0xFF0000,
-                fields: [
-                    { name: "👤 Identitas Pengirim", value: `\`\`\`${nama}\`\`\``, inline: true },
-                    { name: "💬 Discord Tag", value: `\`\`\`${discord}\`\`\``, inline: true },
-                    { name: "🗺️ Nama Map / Game", value: `\`\`\`${map}\`\`\``, inline: false },
-                    { name: "🔗 Link Map / Game", value: linkGame, inline: false },
-                    { name: "📅 Tanggal Event", value: `\`${tglEvent}\``, inline: true },
-                    { name: "⏰ Jam / Waktu Event", value: `\`${jamEvent} WIB\``, inline: true },
-                    { name: "📜 Detail & Agenda", value: undangan, inline: false },
-                    { name: "📸 Bukti Terlampir", value: `${files.length} Foto Screenshot (Terkompresi)`, inline: true },
-                    { name: "📌 Status", value: "🔴 MENUNGGU ACC ADMIN", inline: true }
-                ],
-                footer: {
-                    text: "Brebes Roblox Form System",
-                    icon_url: "https://i.imgur.com/83pM34z.png"
-                },
-                timestamp: new Date().toISOString()
-            }]
-        };
-
-        formData.append('payload_json', JSON.stringify(payload));
-
-        try {
-            // 1. Kompres foto & kirim ke Discord Webhook
-            for (let i = 0; i < files.length; i++) {
-                const compressedBlob = await compressImage(files[i]);
-                const cleanName = nama.replace(/[^a-z0-9]/gi, '_').toLowerCase();
-                formData.append(`files[${i}]`, compressedBlob, `bukti_${cleanName}_${i + 1}.jpg`);
-            }
-
-            const discordPromise = fetch(DISCORD_WEBHOOK_URL, {
-                method: 'POST',
-                body: formData
-            });
-
-            // 2. Kirim data ke Google Spreadsheet
-            const spreadsheetPayload = {
-                nama: nama,
-                discord: discord,
-                map: map,
-                link: linkGame,
-                tanggal: tglEvent,
-                jam: jamEvent,
-                undangan: undangan,
-                verified: "ACC"
-            };
-
-            const sheetPromise = fetch(SPREADSHEET_WEB_APP_URL, {
-                method: 'POST',
-                mode: 'no-cors',
-                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-                body: JSON.stringify(spreadsheetPayload)
-            });
-
-            await Promise.all([discordPromise, sheetPromise]);
-
-            document.getElementById('formSection').style.display = 'none';
-            document.getElementById('successSection').style.display = 'block';
-            window.scrollTo(0, 0);
-
-        } catch (error) {
-            console.error(error);
-            alert("Terjadi kesalahan jaringan.");
-            submitBtn.disabled = false;
-            submitBtn.innerText = "Kirim Data Ke HQ";
-        }
+    const response = await fetch(GOOGLE_APPS_SCRIPT_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
     });
 
-    function resetBtn() {
-        submitBtn.disabled = false;
-        submitBtn.innerText = "Kirim Data Ke HQ";
+    const result = await response.json();
+
+    if (result.ok) {
+      document.getElementById("formContainer").style.display = "none";
+      const successSection = document.getElementById("successSection");
+      successSection.style.display = "block";
+      
+      if (tier === 'paid') {
+        document.getElementById("successIcon").style.color = "#f59e0b";
+        document.getElementById("successTitle").textContent = "PENGAJUAN VIP (Rp 200.000) DITERIMA!";
+        document.getElementById("successDesc").textContent = "Pengajuan Berbayar (VIP Konten) kamu telah masuk ke sistem prioritas HQ Brebes Roblox.";
+        const noticeBox = document.getElementById("successNoticeBox");
+        noticeBox.className = "notice-box paid-notice";
+        document.getElementById("successNoticeList").innerHTML = `
+          <li>Admin akan segera memverifikasi bukti transfer pembayaran sebesar Rp 200.000.</li>
+          <li>Jadwal event & produksi <strong>1 Konten Video HD Eksklusif</strong> akan dikoordinasikan langsung via Discord.</li>
+        `;
+      }
+
+      window.scrollTo(0, 0);
+    } else {
+      showStatus("Gagal: " + (result.message || "Terjadi kesalahan server."), "error");
+      submitBtn.disabled = false;
+      submitBtn.textContent = tier === 'free' ? "KIRIM PENGAJUAN FREE ↗" : "KIRIM PENGAJUAN VIP — Rp 200.000 ↗";
     }
+  } catch (err) {
+    console.error(err);
+    showStatus("Koneksi gagal. Periksa jaringan internet lalu coba kembali.", "error");
+    submitBtn.disabled = false;
+    submitBtn.textContent = tier === 'free' ? "KIRIM PENGAJUAN FREE ↗" : "KIRIM PENGAJUAN VIP — Rp 200.000 ↗";
+  }
+});
 </script>
-
 </body>
 </html>
